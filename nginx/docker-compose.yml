@@ -1,9 +1,11 @@
-services: 
-nginx:
-  image: nginx:latest
-  container_name: nginx-web-stiven
-  ports:
-   - "89:80"
-  volumes:
-    - ../web:/usr/share/nginx/html:ro
-  restart: unless-stopped
+version: "3.8"
+
+services:
+  nginx:
+    image: nginx:latest
+    container_name: nginx-web-stiven
+    ports:
+      - "89:80"
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
+    restart: unless-stopped
